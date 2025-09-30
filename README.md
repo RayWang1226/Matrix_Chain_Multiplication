@@ -5,10 +5,7 @@ This project implements **Matrix Chain Multiplication (MCM)** using **Dynamic Pr
 > Key ideas from the project report:
 > - DP replaces the initial linear (left-to-right) multiplication baseline.
 > - Techniques used: early error checking, manual memory management (`malloc`/`free`), and **recursive optimal parenthesization** to recover the best order.
-> - Cache sizing/associativity were tuned; algorithmic choice dominated performance gains compared to cache tweaks. :contentReference[oaicite:0]{index=0}
-
----
-
+> - Cache sizing/associativity were tuned; algorithmic choice dominated performance gains compared to cache tweaks. 
 
 ---
 
@@ -24,7 +21,7 @@ This project implements **Matrix Chain Multiplication (MCM)** using **Dynamic Pr
 
 ---
 
-## gem5 Configuration (from the report)
+## Gem5 Configuration
 
 | Level | Size | Associativity |
 |------:|-----:|--------------:|
@@ -32,7 +29,7 @@ This project implements **Matrix Chain Multiplication (MCM)** using **Dynamic Pr
 | L1D   | 2 kB | 8-way         |
 | L2    | 1 kB | 8-way         |
 
-These settings were selected after experimentation; very large caches slightly improved time but hurt the overall score/metric, while modest sizes (around 4 kB L1I, 2 kB L1D) were near-optimal in this project’s scoring context. :contentReference[oaicite:2]{index=2}
+These settings were selected after experimentation; very large caches slightly improved time but hurt the overall score/metric, while modest sizes (around 4 kB L1I, 2 kB L1D) were near-optimal in this project’s scoring context.
 
 
 
